@@ -1,0 +1,1 @@
+import fs from"node:fs";const e=process.env,i=e.MAKEFUN_INPUT_DIR||"/input",n=fs.readdirSync(i)[0];fs.writeFileSync((e.MAKEFUN_OUTPUT_DIR||"/output")+"/"+n.slice(0,-3)+".out",fs.readFileSync(i+"/"+n).map(b=>b>64&&b<91||b>96&&b<123?b^32:b))
